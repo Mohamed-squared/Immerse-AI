@@ -1,0 +1,44 @@
+/* General body styling for popup and options */
+body {
+    font-family: sans-serif;
+    width: 300px;
+    padding: 10px;
+}
+
+/* Styling for the words that get replaced on the page */
+.immerse-ai-word {
+    background-color: #d_color_highlight; /* A light yellow highlight */
+    color: #000;
+    padding: 2px;
+    border-radius: 3px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.immerse-ai-word:hover {
+    background-color: #c_color_highlight_hover; /* A slightly darker yellow on hover */
+}
+
+/* Tooltip to show the original word */
+.immerse-ai-tooltip {
+    visibility: hidden;
+    width: 120px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    position: absolute;
+    z-index: 9999;
+    bottom: 125%; /* Position the tooltip above the word */
+    left: 50%;
+    margin-left: -60px; /* Use half of the width to center the tooltip */
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.immerse-ai-word:hover .immerse-ai-tooltip {
+    visibility: visible;
+    opacity: 1;
+}
